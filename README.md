@@ -5,14 +5,14 @@
 ### Building useful things across software and hardware.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ajaya2006-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Ajaya2006)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajayakumarsahoo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajaya-kumar-sahoo-066a18321)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-14B8A6?style=flat-square&logo=gmail&logoColor=white)](mailto:sahooajayaaks12345@gmail.com)
 
 </div>
 
 ## About
 
-I’m Ajaya Kumar Sahoo, a developer exploring full-stack apps, IoT, and embedded systems. I enjoy turning practical ideas into projects—from campus tools and web experiences to sensor-based prototypes.
+I’m Ajaya Kumar Sahoo, a BTech CSE student and full-stack web developer working with React and Tailwind. I’m also interested in graphic design, UI/UX, IoT, and embedded systems. I enjoy turning practical ideas into projects—from campus tools and web experiences to sensor-based prototypes.
 
 ## Selected work
 
@@ -88,7 +88,7 @@ A simulated heart-rate monitor with BPM readings, LCD feedback, and alerts.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ajaya2006/Ajaya2006/output/github-snake-cyan.svg" alt="GitHub contribution snake" width="95%"/>
+<img src="./github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="95%"/>
 
 </div>
 
