@@ -1,56 +1,99 @@
 <div align="center">
 
-# Hi, I'm Ajaya Kumar Sahoo 👋
+<img src="./assets/ajaya-profile-header.svg" alt="Ajaya Kumar Sahoo — software, IoT, and embedded systems" width="100%"/>
 
-**System & IoT Builder · Full-Stack Developer · Embedded Systems Enthusiast**
+### Building useful things across software and hardware.
 
-<img src="https://komarev.com/ghpvc/?username=Ajaya2006&color=00d4ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-
-</div>
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|:---|:---|:---|
-| [CampusLoop](https://github.com/Ajaya2006/CampusLoop) | Student marketplace for buying, selling, and swapping on campus | — |
-| [Caredesk](https://github.com/Ajaya2006/Caredesk) | Clinic management system | — |
-| [Smart Parking System](https://github.com/Ajaya2006/Smart-Parking-System-using-Ultrasonic-Sensors) | Real-time ultrasonic parking detection and guidance | Arduino · Ultrasonic Sensors |
-| [Smart Home Controller](https://github.com/Ajaya2006/Smart-Home-Controller-) | Cost-effective smart home automation and monitoring | IoT · Embedded Systems |
-| [Heartbeat Monitor](https://github.com/Ajaya2006/Heartbeat-Monitor-With-Alert-Systems-with-Embedded-systems) | Heart-rate monitoring with alerts and LCD feedback | Arduino · LCD · Sensors |
-| [Anti-Theft Locker](https://github.com/Ajaya2006/Anti-Theft-Locker-Embedded-System) | Keypad security with servo locking and alarm lockout | Arduino · Servo · Keypad |
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&theme=tokyonight&hide_border=true" alt="Ajaya's GitHub stats"/> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Ajaya2006&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ajaya2006&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Contribution activity graph" width="95%"/>
+[![GitHub](https://img.shields.io/badge/GitHub-Ajaya2006-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Ajaya2006)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajayakumarsahoo)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-14B8A6?style=flat-square&logo=gmail&logoColor=white)](mailto:sahooajayaaks12345@gmail.com)
 
 </div>
 
-## 🐍 Contribution Snake
+## About
+
+I’m Ajaya Kumar Sahoo, a developer exploring full-stack apps, IoT, and embedded systems. I enjoy turning practical ideas into projects—from campus tools and web experiences to sensor-based prototypes.
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌦️ Weather Site
+A polished weather experience with forecasts, air quality, and animated conditions.
+
+**React · TypeScript · Tailwind CSS**
+
+[View project →](https://github.com/Ajaya2006/weather-site)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 CampusLoop
+A student marketplace to buy, sell, and swap without leaving campus.
+
+**JavaScript**
+
+[View project →](https://github.com/Ajaya2006/CampusLoop)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🅿️ Smart Parking
+An ultrasonic parking prototype that detects open spaces and guides drivers.
+
+**C++ · Arduino · Ultrasonic sensors**
+
+[View project →](https://github.com/Ajaya2006/Smart-Parking-System-using-Ultrasonic-Sensors)
+
+</td>
+<td width="50%" valign="top">
+
+### ❤️ Heartbeat Monitor
+A simulated heart-rate monitor with BPM readings, LCD feedback, and alerts.
+
+**C++ · Arduino · I²C LCD**
+
+[View project →](https://github.com/Ajaya2006/Heartbeat-Monitor-With-Alert-Systems-with-Embedded-systems)
+
+</td>
+</tr>
+</table>
+
+## Tech I work with
 
 <div align="center">
 
-<img src="./github-contribution-grid-snake.svg" alt="Contribution snake"/>
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
+![C++](https://img.shields.io/badge/C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=659AD2)
+![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB)
+![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
 
 </div>
 
-## 📫 Connect
+## GitHub at a glance
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-00d4ff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahooajayaaks12345@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-00ff7f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ajaya2006)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajayakumarsahoo)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=CBD5E1&icon_color=5EEAD4" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=CBD5E1" alt="Most used languages"/>
+
+</div>
+
+## Contribution trail
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ajaya2006/Ajaya2006/output/github-snake-cyan.svg" alt="GitHub contribution snake" width="95%"/>
 
 </div>
 
 <div align="center">
 
-*Building practical systems, one project at a time.*
+*Curious by default. Building one useful thing at a time.*
 
 </div>
