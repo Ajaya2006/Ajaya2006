@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ajaya-profile-header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ajaya-profile-header-light.svg">
-  <img src="./assets/ajaya-profile-header-dark.svg" alt="Ajaya Kumar Sahoo — design-led software and embedded systems developer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ajaya-profile-header-dark-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ajaya-profile-header-light-v2.svg">
+  <img src="./assets/ajaya-profile-header-dark-v2.svg" alt="Ajaya Kumar Sahoo — design-led software and embedded systems developer" width="100%">
 </picture>
 
 <br>
