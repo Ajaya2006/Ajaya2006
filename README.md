@@ -1,99 +1,112 @@
 <div align="center">
 
-<img src="./assets/ajaya-profile-header.svg" alt="Ajaya Kumar Sahoo — software, IoT, and embedded systems" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ajaya-profile-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ajaya-profile-header-light.svg">
+  <img src="./assets/ajaya-profile-header-dark.svg" alt="Ajaya Kumar Sahoo — full-stack development, UI/UX, and embedded systems" width="100%">
+</picture>
 
-### Building useful things across software and hardware.
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ajaya2006-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Ajaya2006)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajaya-kumar-sahoo-066a18321)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-14B8A6?style=flat-square&logo=gmail&logoColor=white)](mailto:sahooajayaaks12345@gmail.com)
+**BTech CSE student · Full-stack developer · UI/UX enthusiast**
+
+[![GitHub](https://img.shields.io/badge/GitHub-AJAYA2006-F97316?style=flat-square&logo=github&logoColor=white)](https://github.com/Ajaya2006)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-LET'S%20CONNECT-F97316?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajaya-kumar-sahoo-066a18321)
+[![Email](https://img.shields.io/badge/EMAIL-SAY%20HELLO-F97316?style=flat-square&logo=gmail&logoColor=white)](mailto:sahooajayaaks12345@gmail.com)
 
 </div>
 
-## About
+---
 
-I’m Ajaya Kumar Sahoo, a BTech CSE student and full-stack web developer working with React and Tailwind. I’m also interested in graphic design, UI/UX, IoT, and embedded systems. I enjoy turning practical ideas into projects—from campus tools and web experiences to sensor-based prototypes.
+### A little about me
 
-## Selected work
+I’m Ajaya Kumar Sahoo, a BTech CSE student building thoughtful web experiences and practical projects. My interests span full-stack development, visual design, IoT, and embedded systems—where clean interfaces meet real-world ideas.
+
+### Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌦️ Weather Site
-A polished weather experience with forecasts, air quality, and animated conditions.
+**01 / WEATHER · WEB**  
+### Weather Site
+A detailed forecast experience with animated conditions, air quality, and lifestyle insights.
 
-**React · TypeScript · Tailwind CSS**
+`REACT` &nbsp; `TYPESCRIPT` &nbsp; `TAILWIND`
 
-[View project →](https://github.com/Ajaya2006/weather-site)
+[Explore project ↗](https://github.com/Ajaya2006/weather-site)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 CampusLoop
-A student marketplace to buy, sell, and swap without leaving campus.
+**02 / COMMUNITY · WEB**  
+### CampusLoop
+A student marketplace to buy, sell, and swap around campus.
 
-**JavaScript**
+`JAVASCRIPT`
 
-[View project →](https://github.com/Ajaya2006/CampusLoop)
+[Explore project ↗](https://github.com/Ajaya2006/CampusLoop)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🅿️ Smart Parking
-An ultrasonic parking prototype that detects open spaces and guides drivers.
+**03 / IOT · EMBEDDED**  
+### Smart Parking
+An ultrasonic prototype that detects free spaces and guides drivers at the gate.
 
-**C++ · Arduino · Ultrasonic sensors**
+`C++` &nbsp; `ULTRASONIC SENSORS`
 
-[View project →](https://github.com/Ajaya2006/Smart-Parking-System-using-Ultrasonic-Sensors)
+[Explore project ↗](https://github.com/Ajaya2006/Smart-Parking-System-using-Ultrasonic-Sensors)
 
 </td>
 <td width="50%" valign="top">
 
-### ❤️ Heartbeat Monitor
-A simulated heart-rate monitor with BPM readings, LCD feedback, and alerts.
+**04 / IOT · EMBEDDED**  
+### Heartbeat Monitor
+A simulated BPM monitor with LCD readouts and low / normal / high alerts.
 
-**C++ · Arduino · I²C LCD**
+`C++` &nbsp; `ARDUINO` &nbsp; `I²C LCD`
 
-[View project →](https://github.com/Ajaya2006/Heartbeat-Monitor-With-Alert-Systems-with-Embedded-systems)
+[Explore project ↗](https://github.com/Ajaya2006/Heartbeat-Monitor-With-Alert-Systems-with-Embedded-systems)
 
 </td>
 </tr>
 </table>
 
-## Tech I work with
+### Tools of the trade
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
-![C++](https://img.shields.io/badge/C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=659AD2)
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB)
-![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=F97316)
+![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=flat-square&logo=typescript&logoColor=F97316)
+![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=F97316)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-181818?style=flat-square&logo=tailwindcss&logoColor=F97316)
+![C++](https://img.shields.io/badge/C%2B%2B-181818?style=flat-square&logo=cplusplus&logoColor=F97316)
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=F97316)
 
 </div>
 
-## GitHub at a glance
+### The GitHub side
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=CBD5E1&icon_color=5EEAD4" alt="GitHub profile statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=CBD5E1" alt="Most used languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F97316&text_color=E7E2DA&icon_color=F97316">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&hide_border=true&bg_color=F4F1EA&title_color=C2410C&text_color=292524&icon_color=C2410C">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F97316&text_color=E7E2DA&icon_color=F97316" alt="Ajaya's GitHub statistics">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F97316&text_color=E7E2DA">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&hide_border=true&bg_color=F4F1EA&title_color=C2410C&text_color=292524">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F97316&text_color=E7E2DA" alt="Most used languages">
+</picture>
 
 </div>
 
-## Contribution trail
-
 <div align="center">
 
-<img src="./github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="95%"/>
-
-</div>
-
-<div align="center">
-
-*Curious by default. Building one useful thing at a time.*
+*Designed with intention. Built one project at a time.*
 
 </div>
