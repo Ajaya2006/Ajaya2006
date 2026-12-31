@@ -1,86 +1,56 @@
 <div align="center">
 
-<!-- ✨ Animated Banner ✨ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./ajaya-banner.svg?v=7">
-  <source media="(prefers-color-scheme: light)" srcset="./ajaya-banner-light.svg?v=1">
-  <img src="./ajaya-banner.svg?v=7" alt="Ajaya Kumar Sahoo — System Architect" width="100%"/>
-</picture>
+# Hi, I'm Ajaya Kumar Sahoo 👋
+
+**System & IoT Builder · Full-Stack Developer · Embedded Systems Enthusiast**
+
+<img src="https://komarev.com/ghpvc/?username=Ajaya2006&color=00d4ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
-<br/>
+## 🚀 Featured Projects
 
-<table align="center" border="0">
-<tr>
-<td width="38%" align="center" valign="middle">
+| Project | Description | Stack |
+|:---|:---|:---|
+| [CampusLoop](https://github.com/Ajaya2006/CampusLoop) | Student marketplace for buying, selling, and swapping on campus | — |
+| [Caredesk](https://github.com/Ajaya2006/Caredesk) | Clinic management system | — |
+| [Smart Parking System](https://github.com/Ajaya2006/Smart-Parking-System-using-Ultrasonic-Sensors) | Real-time ultrasonic parking detection and guidance | Arduino · Ultrasonic Sensors |
+| [Smart Home Controller](https://github.com/Ajaya2006/Smart-Home-Controller-) | Cost-effective smart home automation and monitoring | IoT · Embedded Systems |
+| [Heartbeat Monitor](https://github.com/Ajaya2006/Heartbeat-Monitor-With-Alert-Systems-with-Embedded-systems) | Heart-rate monitoring with alerts and LCD feedback | Arduino · LCD · Sensors |
+| [Anti-Theft Locker](https://github.com/Ajaya2006/Anti-Theft-Locker-Embedded-System) | Keypad security with servo locking and alarm lockout | Arduino · Servo · Keypad |
 
-<!-- 🪪 Swinging Lanyard ID Card -->
-<img src="./ajaya-lanyard.svg?v=2" alt="Ajaya Kumar Sahoo ID badge" width="330"/>
-
-</td>
-<td width="62%" valign="middle">
-
-### 🌟 My Creation Nexus
-
-| 🎌 Project | 💻 Tech | ⭐ |
-|:---|:---:|:---:|
-| [🎨 Design System Core](https://github.com/AjaySahoo/Design-System-Core) | `CSS` `Figma` `React` | 20 |
-| [🤖 AI Chat Interface](https://github.com/AjaySahoo/AI-Chat-Interface) | `React` `OpenAI` `JS` | 15 |
-| [⚡ Cloud Architecture](https://github.com/AjaySahoo/Cloud-Architecture) | `AWS` `Terraform` `Python` | 12 |
-| [🖥️ Portfolio Generator](https://github.com/AjaySahoo/Portfolio-Generator) | `TypeScript` `Next.js` | 8 |
-
-<br/>
-
-> 💻 *"Design is not just what it looks like, design is how it works."*
-
-</td>
-</tr>
-</table>
-
-<br/>
+## 📊 GitHub Analytics
 
 <div align="center">
 
-### 📊 System Analytics
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&theme=tokyonight&hide_border=true" alt="Ajaya's GitHub stats"/> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
-<img src="./ajaya-stats.svg?v=2" alt="GitHub Stats" height="185"/>
-<img src="./ajaya-langs.svg?v=2" alt="Top Languages" height="185"/>
+<img src="https://streak-stats.demolab.com?user=Ajaya2006&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<br/><br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ajaya2006&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Contribution activity graph" width="95%"/>
 
-<img src="https://streak-stats.demolab.com?user=AjaySahoo&theme=radical&hide_border=true&background=0d1117&ring=00d4ff&fire=00ff7f&currStreakLabel=ffffff" alt="GitHub Streak"/>
+</div>
 
-<br/><br/>
+## 🐍 Contribution Snake
 
-<!-- 📈 Contribution Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AjaySahoo&bg_color=0d1117&color=00d4ff&line=00ff7f&point=00d4ff&area=true&area_color=00ff7f&hide_border=true&custom_title=Contribution%20Graph%20⚡" alt="Contribution graph" width="95%"/>
+<div align="center">
 
-<br/><br/>
+<img src="./github-contribution-grid-snake.svg" alt="Contribution snake"/>
 
-<!-- 🏆 Trophies -->
-<img src="./ajaya-trophies.svg?v=2" alt="Trophies" width="95%"/>
+</div>
 
-<br/><br/>
+## 📫 Connect
 
-### 🐍 Contribution Snake
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/AjaySahoo/AjaySahoo/output/github-snake-cyan.svg" alt="Contribution snake"/>
+[![Email](https://img.shields.io/badge/Email-00d4ff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahooajayaaks12345@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-00ff7f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ajaya2006)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajayakumarsahoo)
 
-<br/><br/>
+</div>
 
-### 📫 Connect with Me
+<div align="center">
 
-<a href="sahooajayaaks12345@gmail.com"><img src="https://img.shields.io/badge/Email-00d4ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Ajaya2006"><img src="https://img.shields.io/badge/GitHub-00ff7f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/ajayakumarsahoo"><img src="https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Ajaya2006&color=00d4ff&style=for-the-badge&label=SYSTEM+VISITS" alt="Profile views"/>
-
-<br/><br/>
-
-*⚡ System active. Ready to build.* ✨
+*Building practical systems, one project at a time.*
 
 </div>
