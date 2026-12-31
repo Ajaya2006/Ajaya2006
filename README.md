@@ -3,32 +3,33 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ajaya-profile-header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/ajaya-profile-header-light.svg">
-  <img src="./assets/ajaya-profile-header-dark.svg" alt="Ajaya Kumar Sahoo — full-stack development, UI/UX, and embedded systems" width="100%">
+  <img src="./assets/ajaya-profile-header-dark.svg" alt="Ajaya Kumar Sahoo — design-led software and embedded systems developer" width="100%">
 </picture>
 
 <br>
 
 **BTech CSE student · Full-stack developer · UI/UX enthusiast**
 
-[![GitHub](https://img.shields.io/badge/GitHub-AJAYA2006-F97316?style=flat-square&logo=github&logoColor=white)](https://github.com/Ajaya2006)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-LET'S%20CONNECT-F97316?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajaya-kumar-sahoo-066a18321)
-[![Email](https://img.shields.io/badge/EMAIL-SAY%20HELLO-F97316?style=flat-square&logo=gmail&logoColor=white)](mailto:sahooajayaaks12345@gmail.com)
+[GitHub](https://github.com/Ajaya2006) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/ajaya-kumar-sahoo-066a18321) &nbsp; / &nbsp; [Email](mailto:sahooajayaaks12345@gmail.com)
 
 </div>
 
----
+<br>
 
-### A little about me
+<div align="center">
 
-I’m Ajaya Kumar Sahoo, a BTech CSE student building thoughtful web experiences and practical projects. My interests span full-stack development, visual design, IoT, and embedded systems—where clean interfaces meet real-world ideas.
+`01 — WEB` &nbsp;&nbsp; `02 — COMMUNITY` &nbsp;&nbsp; `03 — IOT` &nbsp;&nbsp; `04 — EMBEDDED`
 
-### Selected work
+</div>
+
+## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 / WEATHER · WEB**  
+<img src="./assets/project-weather.svg" alt="Illustration of the Weather Site project" width="100%">
+
 ### Weather Site
 A detailed forecast experience with animated conditions, air quality, and lifestyle insights.
 
@@ -39,7 +40,8 @@ A detailed forecast experience with animated conditions, air quality, and lifest
 </td>
 <td width="50%" valign="top">
 
-**02 / COMMUNITY · WEB**  
+<img src="./assets/project-campusloop.svg" alt="Illustration of the CampusLoop project" width="100%">
+
 ### CampusLoop
 A student marketplace to buy, sell, and swap around campus.
 
@@ -52,7 +54,8 @@ A student marketplace to buy, sell, and swap around campus.
 <tr>
 <td width="50%" valign="top">
 
-**03 / IOT · EMBEDDED**  
+<img src="./assets/project-parking.svg" alt="Illustration of the Smart Parking project" width="100%">
+
 ### Smart Parking
 An ultrasonic prototype that detects free spaces and guides drivers at the gate.
 
@@ -63,7 +66,8 @@ An ultrasonic prototype that detects free spaces and guides drivers at the gate.
 </td>
 <td width="50%" valign="top">
 
-**04 / IOT · EMBEDDED**  
+<img src="./assets/project-heartbeat.svg" alt="Illustration of the Heartbeat Monitor project" width="100%">
+
 ### Heartbeat Monitor
 A simulated BPM monitor with LCD readouts and low / normal / high alerts.
 
@@ -75,7 +79,7 @@ A simulated BPM monitor with LCD readouts and low / normal / high alerts.
 </tr>
 </table>
 
-### Tools of the trade
+## In my toolkit
 
 <div align="center">
 
@@ -88,25 +92,8 @@ A simulated BPM monitor with LCD readouts and low / normal / high alerts.
 
 </div>
 
-### The GitHub side
-
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F97316&text_color=E7E2DA&icon_color=F97316">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&hide_border=true&bg_color=F4F1EA&title_color=C2410C&text_color=292524&icon_color=C2410C">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ajaya2006&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F97316&text_color=E7E2DA&icon_color=F97316" alt="Ajaya's GitHub statistics">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F97316&text_color=E7E2DA">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&hide_border=true&bg_color=F4F1EA&title_color=C2410C&text_color=292524">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaya2006&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F97316&text_color=E7E2DA" alt="Most used languages">
-</picture>
-
-</div>
-
-<div align="center">
-
-*Designed with intention. Built one project at a time.*
+*Design-minded by nature. Builder by habit.*
 
 </div>

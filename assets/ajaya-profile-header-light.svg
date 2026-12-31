@@ -1,34 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
-  <title id="title">Ajaya Kumar Sahoo</title>
-  <desc id="desc">A warm off-white editorial banner with orange details and a geometric circuit-inspired illustration.</desc>
+  <title id="title">Ajaya Kumar Sahoo — Design-led developer</title>
+  <desc id="desc">Bold warm-white and orange portfolio banner with an illustrated creative-build workspace.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#F7F4EE"/>
-      <stop offset="1" stop-color="#EDE8DF"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop stop-color="#EA580C" stop-opacity=".17"/>
-      <stop offset="1" stop-color="#EA580C" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#292524" stroke-opacity=".07"/>
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FBF9F4"/><stop offset="1" stop-color="#EDE6DB"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#EA580C" stop-opacity=".17"/><stop offset="1" stop-color="#EA580C" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#292524" stroke-opacity=".065"/></pattern>
   </defs>
-  <rect width="1200" height="380" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="380" rx="24" fill="url(#grid)"/>
-  <ellipse cx="950" cy="190" rx="280" ry="250" fill="url(#halo)"/>
-  <path d="M780 74h90v58h74m-164 0h46v64h110m-202 0h75v79h63m67-238v51h70v53m-70 55v46h82" fill="none" stroke="#C2410C" stroke-opacity=".54" stroke-width="2"/>
-  <g fill="#C2410C">
-    <circle cx="944" cy="132" r="5"/><circle cx="870" cy="196" r="5"/><circle cx="944" cy="275" r="5"/><circle cx="1066" cy="104" r="5"/><circle cx="1070" cy="284" r="5"/>
+  <rect width="1200" height="380" rx="24" fill="url(#bg)"/><rect width="1200" height="380" rx="24" fill="url(#grid)"/>
+  <ellipse cx="955" cy="182" rx="290" ry="260" fill="url(#glow)"/>
+  <path d="M72 70h38" stroke="#C2410C" stroke-width="5" stroke-linecap="round"/>
+  <text x="72" y="155" fill="#1C1917" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="64" font-weight="750" letter-spacing="-2.5">Ajaya Kumar Sahoo</text>
+  <text x="76" y="199" fill="#C2410C" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">DESIGN-LED DEVELOPER</text>
+  <text x="76" y="244" fill="#57534E" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">I make ideas real — on screen and off.</text>
+  <rect x="76" y="286" width="224" height="36" rx="18" fill="#EA580C" fill-opacity=".1" stroke="#C2410C" stroke-opacity=".45"/>
+  <circle cx="96" cy="304" r="5" fill="#C2410C"/><text x="111" y="309" fill="#292524" font-family="monospace" font-size="12" letter-spacing="1">WEB  +  IOT  +  HARDWARE</text>
+  <g transform="translate(765 55) rotate(-5 170 140)">
+    <rect x="0" y="0" width="300" height="230" rx="18" fill="#FFFFFF" fill-opacity=".58" stroke="#292524" stroke-opacity=".2"/>
+    <path d="M0 48h300" stroke="#292524" stroke-opacity=".14"/><circle cx="24" cy="24" r="5" fill="#C2410C"/><circle cx="42" cy="24" r="5" fill="#292524" fill-opacity=".28"/><circle cx="60" cy="24" r="5" fill="#292524" fill-opacity=".15"/>
+    <text x="22" y="83" fill="#C2410C" font-family="monospace" font-size="12">// CURRENT MODE</text>
+    <text x="22" y="117" fill="#292524" font-family="monospace" font-size="18">idea<span fill="#C2410C"> → </span>prototype</text>
+    <rect x="22" y="139" width="256" height="1" fill="#292524" fill-opacity=".14"/>
+    <text x="22" y="169" fill="#57534E" font-family="monospace" font-size="12">frontend</text><rect x="106" y="158" width="142" height="8" rx="4" fill="#292524" fill-opacity=".1"/><rect x="106" y="158" width="116" height="8" rx="4" fill="#EA580C"/>
+    <text x="22" y="199" fill="#57534E" font-family="monospace" font-size="12">embedded</text><rect x="106" y="188" width="142" height="8" rx="4" fill="#292524" fill-opacity=".1"/><rect x="106" y="188" width="84" height="8" rx="4" fill="#C2410C"/>
   </g>
-  <circle cx="974" cy="190" r="78" fill="#F7F4EE" fill-opacity=".88" stroke="#C2410C" stroke-opacity=".72" stroke-width="2"/>
-  <circle cx="974" cy="190" r="57" fill="none" stroke="#292524" stroke-opacity=".2" stroke-dasharray="3 8"/>
-  <path d="M974 148v42l29 18" fill="none" stroke="#C2410C" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
-  <circle cx="974" cy="190" r="5" fill="#C2410C"/>
-  <path d="M72 76h36" stroke="#C2410C" stroke-linecap="round" stroke-width="5"/>
-  <text x="72" y="159" fill="#1C1917" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Ajaya Kumar Sahoo</text>
-  <text x="76" y="204" fill="#C2410C" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">CODE  /  DESIGN  /  HARDWARE</text>
-  <text x="76" y="253" fill="#57534E" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Curious mind. Practical builds. Thoughtful details.</text>
-  <text x="76" y="326" fill="#78716C" font-family="monospace" font-size="12" letter-spacing="2">BTECH CSE  ·  BHUBANESWAR, INDIA</text>
-  <text x="1128" y="340" fill="#C2410C" font-family="monospace" font-size="13" text-anchor="end">AJAYA2006 / 01</text>
+  <g transform="translate(1051 74) rotate(8)"><rect width="94" height="94" rx="22" fill="#F97316"/><path d="M27 29h40v40H27z" fill="none" stroke="#1C120D" stroke-width="5"/><path d="M35 42h24M35 51h24M35 60h16" stroke="#1C120D" stroke-width="4" stroke-linecap="round"/></g>
+  <g transform="translate(1028 267) rotate(6)"><rect width="116" height="54" rx="13" fill="#FB923C"/><text x="58" y="34" fill="#1C120D" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">BUILD / 01</text></g>
+  <text x="1127" y="350" fill="#78716C" font-family="monospace" font-size="11" text-anchor="end" letter-spacing="2">BTECH CSE · BHUBANESWAR</text>
 </svg>
